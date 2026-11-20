@@ -1,0 +1,16 @@
+build/
+test/sim_build/
+test/results.xml
+test/results_*.xml
+test/gate_level_netlist.v
+test/*.vcd
+test/*.fst
+__pycache__/
+*.pyc
+.venv/
+
+# Generated delivery archives
+deliverables/
+
+# Local verification reports
+reports/
