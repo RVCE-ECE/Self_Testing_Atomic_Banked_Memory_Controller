@@ -95,7 +95,7 @@ Official hosted TTSKY26e jobs have not been run as part of preparing this folder
 
 ## Credits
 
-This project was executed by Vinay and Shylashree N from RVCE. We sincerely
+This project was executed by Vinay A , Vineet V Havanur, Surya Radha Balaji , Tejas S Math and Shylashree N from RVCE. We sincerely
 acknowledge CoE-ICAS and the Department of ECE, RVCE, for the resources. Special
 thanks to Dr. H V Ravish Aradhya (HoD, ECE), Dr. K. R. Usha Rani (Associate Dean,
 PG), Dr. K. S. Geetha (Vice Principal), and Dr. K. N. Subramanya (Principal).
