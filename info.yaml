@@ -1,7 +1,7 @@
 # TTSKY26e digital project: exactly one tile.
 project:
   title: "Self-testing atomic banked memory"
-  author: "Vinay, Shylashree N, RV College of Engineering"
+  author: "Vinay,  Vineet V Havanur, Surya Radha Balaji , Tejas S Math , Shylashree N, RV College of Engineering"
   discord: ""
   description: "Three-client two-bank 4-bit memory with atomic fetch-add, fair arbitration, backpressure and on-chip self-test"
   language: "Verilog"
