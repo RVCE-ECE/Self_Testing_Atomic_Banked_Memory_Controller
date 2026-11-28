@@ -94,7 +94,7 @@ required. A host or logic analyzer is optional for diagnostic byte commands.
 
 ## Credits
 
-This project was executed by Vinay and Shylashree N from RV College of Engineering.
+This project was executed by Vinay, Vineet V Havanur, Surya Radha Balaji , Tejas S Math and Shylashree N from RV College of Engineering.
 We gratefully acknowledge the Center of Excellence (CoE) in Integrated Circuits
 and Systems (ICAS) and the Department of Electronics and Communication
 Engineering (ECE) for providing the necessary resources and guidance.
