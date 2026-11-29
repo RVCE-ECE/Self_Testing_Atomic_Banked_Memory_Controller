@@ -16,7 +16,7 @@ inside the tile. The reusable native core also supports and is tested at 8 bits.
 .github/workflows/    test.yaml, gds.yaml, docs.yaml
 src/                 Three synthesizable RTL files and shuttle config.json
 test/                Native scoreboards, pin regression and demo testbench
-docs/                Project datasheet, architecture and submission checklist
+docs/                Project datasheet and architecture
 scripts/             Verification, packaging and optional local physical helpers
 flow/                Optional local OpenLane scripts and pin template
 info.yaml            Authors, top module, source files, tile allocation and pins
@@ -68,30 +68,7 @@ demo, pin checks and three atomic mutation checks. The RTL files are unchanged.
 Python is required; override `IVERILOG` and `VVP` if the tools are not on PATH or
 installed under `C:/iverilog/bin`. See [test instructions](test/README.md).
 
-## GitHub and college submission
 
-Upload the **contents of this folder** at the repository root, including the
-hidden `.github` directory. `info.yaml` must be at the root, not inside another
-folder. Start in your personal public repository. Wait for all three workflows
-**test**, **gds** and **docs** to pass. The gds workflow includes precheck and
-routed gate simulation. A local simulation pass does not replace hosted jobs.
-
-Then import the repository into **RVCE-ECE**, add the college About description,
-and set repository Settings > Pages > Source to **GitHub Actions**. Verify all
-three workflows there too. Use the Code-tab repository URL for the shuttle and
-choose **Submit a new revision**. The supplied college instructions specify the
-designated purchasing account, one tile and no PCB option. Account selection,
-purchase, publication, hosted job execution and actual submission are separate
-manual steps. See [submission checklist](docs/submission_checklist.md).
-
-## Local physical evidence
-
-The verified original project is preserved in the sibling `banked_memory` folder.
-Its GDS is at
-`build/openlane/banked_memory/results/final/gds/tt_um_vinay_mem_access.gds`.
-The original local evidence records a 161 x 111.52 um die, zero reported local
-routing/Magic/LVS/antenna errors and positive checked setup and hold slacks.
-Official hosted TTSKY26e jobs have not been run as part of preparing this folder.
 
 ## Credits
 
